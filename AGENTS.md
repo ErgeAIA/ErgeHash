@@ -1,6 +1,6 @@
 # AGENTS.md — ErgeHash
 
-> 只保留代码之外仍需判断的约束；命令、架构与数据流以源码为准。常用命令在 `tauri-app/` 下执行：`pnpm run tauri dev`、`pnpm run build`、`pnpm run tauri build`；Rust 检查在 `src-tauri/` 下执行 `cargo check` / `cargo test`（当前无测试套件）。
+> 只保留代码之外仍需判断的约束；命令、架构与数据流以源码为准。常用命令在仓库根执行：`pnpm install`、`pnpm run tauri dev`（Vite 端口 1431）、`pnpm run build`、`pnpm run tauri build`；Rust 检查在 `src-tauri/` 下执行 `cargo check` / `cargo test`（当前无测试套件）。
 
 ## 跨层契约
 - 新增 Tauri command 必须在 `commands/<module>.rs` 定义并标注 `#[tauri::command]`、在 `lib.rs` 的 `invoke_handler` 注册、在 `services/api.ts` 加封装，三处缺一不可。
