@@ -47,3 +47,6 @@ tokio = { version = "1", features = ["sync", "parking_lot"] }
 thiserror = "2"
 
 # [ERGE-DEBUG] vendor/wry 调试副本已于 2026-08-15 删除；BUG-005 根因与回退说明见 docs/.AI/debug-log.md。
+
+[profile.dev.package."*"]
+debug = false
