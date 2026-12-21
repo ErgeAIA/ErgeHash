@@ -2,7 +2,7 @@
 name = "erge-hash"
 version = "0.9.96"
 description = "二哥的文件哈希检验工具"
-authors = ["B站🔥宝藏二哥AIA <ergeaia@agent.qq.com>"]
+authors = ["ErgeAIA <ergeaia@agent.qq.com>"]
 edition = "2021"
 
 [package.metadata.tauri]
